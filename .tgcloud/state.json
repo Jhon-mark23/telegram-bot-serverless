@@ -1,0 +1,7 @@
+{
+  "last_known_revision": 11,
+  "init_templates": {
+    "tgcloud/schema.js": "sha256:4e224361adef7d6008be8ef260c27a94c156d37139caa507642b9af61c7f55ac",
+    "tgcloud/handlers/message.js": "sha256:a9c3154acb8bb2dd98c0b8dca809dc03b229a8337f72639be97f2bbe27a98900"
+  }
+}

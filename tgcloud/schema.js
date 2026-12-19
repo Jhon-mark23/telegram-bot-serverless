@@ -1,10 +1,24 @@
+// tgcloud/schema.js — tables for the multi-platform bot.
+
 import { table, integer, text } from 'sdk/db';
 
-// Your database tables go here as named exports. Deploying this file registers the
-// schema; applying the changes (a migration) updates the database.
+export const knownGroups = table('known_groups', {
+  id: integer('id').primaryKey(),
+  title: text('title'),
+  type: text('type'),
+  username: text('username'),
+  addedAt: text('added_at'),
+});
 
-// Uncomment to define your first table:
-// export const users = table('users', {
-//   id:   integer('id').primaryKey({ autoIncrement: true }),
-//   name: text('name').notNull(),
-// });
+export const admins = table('admins', {
+  userId: integer('user_id').primaryKey(),
+  addedAt: text('added_at'),
+});
+
+export const fbSessions = table('fb_sessions', {
+  chatId: integer('chat_id').primaryKey(),
+  qualitiesJson: text('qualities_json'),
+  title: text('title'),
+  duration: text('duration'),
+  createdAt: text('created_at'),
+});
